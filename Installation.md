@@ -17,7 +17,7 @@ unzip WhoKnows-v0.1.1-rc-gamma.zip
 cd WhoKnows-0.1.1-rc-gamma/
 ```
 ## Termux or any Linux
-## Get the latest development version
+**Get the latest development version**
 
 ```bash
 git clone https://github.com/krishealty/WhoKnows.git
