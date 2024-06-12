@@ -16,7 +16,7 @@ Download the release as a ZIP file
 unzip WhoKnows-v0.1.1-rc-gamma.zip
 cd WhoKnows-0.1.1-rc-gamma/
 ```
-
+## Termux or any Linux
 ## Get the latest development version
 
 ```bash
