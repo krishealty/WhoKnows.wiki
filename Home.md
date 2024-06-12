@@ -3,7 +3,7 @@
 * Download:[[WhoKnows 0.1.1|https://github.com/krishealty/WhoKnows/releases/tag/v0.1.1-rc-gamma]] - Stable - 12 June 2024
 Check out the [[Features|Features]].
 * [[Learn what makes WhoKnows a next generation web scanner|https://github.com/krishealty/WhoKnows/wiki/Related-Projects]].
-* Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] or find out about WhoKnows [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
+* Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] or find out about WhoKnows Usage and [[Advanced Usage|Advanced Usage]].
 * Learn how you can [[contribute|https://github.com/krishealty/WhoKnows/wiki/Writing-WhatWeb-Plugins]] to make WhatWeb better!
 
 
