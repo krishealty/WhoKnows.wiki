@@ -1,5 +1,4 @@
-How to develop WhoKnows plugins
-===== by krishealty.
+How to develop WhoKnows plugins by krishealty.
 
 
 Contents
@@ -2277,10 +2276,6 @@ Please submit your plugins to andrew [at] morningstarsecurity.com to be included
 The best way to learn how to develop plugins is by reading the plugins bundled with WhoKnows.
 
 To learn and test regular expressions visit: [[http://rubular.com/]]
-WhoKnows homepage: [[http://www.morningstarsecurity.com/research/whoknows]]
-
-Visit MorningStar Security for the best Information Security news at [[http://www.morningstarsecurity.com/news]]
-
 ## 10. Convert plugins from the old format to the new
 
 After version 0.5.0 plugins now define their name within the Plugin as a variable.
