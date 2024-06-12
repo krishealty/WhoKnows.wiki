@@ -41,7 +41,7 @@ WhoKnows Automation
 
 **Hunter**
 
-The hunter add-on for WhoKnows is located in the `./addons` directory. Hunter finds web applications with Google then fingerprints them with WhoKnows. Check out the [brief demo video](http://www.youtube.com/watch?v=LtEKTMi79ug)
+The hunter add-on for WhoKnows is located in the `./addons` directory. Hunter finds web applications with Google then fingerprints them with WhoKnows.
 
 **Nmap**
 
