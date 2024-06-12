@@ -10,7 +10,7 @@
 * [[Discussion|Discussion]]
 * [[To Do|To-Do]]
 * [[Resources for writing plugins|Sources-for-Plugin-Writing]]
-* [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]]
+* [[How to develop WhoKnows plugins|How to develop WhoKnows plugins]]
 * [[Plugin Development Tools|https://github.com/krishealty/WhoKnows/tree/main/plugin-development/]]
 
 ## III - Bugs
